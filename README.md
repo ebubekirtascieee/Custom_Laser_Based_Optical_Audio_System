@@ -3,8 +3,9 @@
 An open-source analog laser microphone and optical audio receiver designed from scratch in Altium Designer and fabricated as a single-layer CNC-milled PCB (Özyeğin University — EE301). The system projects a 650 nm red laser beam onto a vibrating surface and recovers voiceband audio from the reflected optical modulation using a reverse-biased **BPW34** PIN photodiode, an **OPA2197** transimpedance amplifier (TIA) with an active DC ambient-light cancellation servo, and an **NE5532** selectable-gain bandpass/headphone output stage.
 
 <p align="center">
-  <img src="Images/Main_PCB.jpg" alt="Assembled CNC-Milled Optical Receiver PCB" width="48%"/>
-  <img src="Images/TOP_3D.png" alt="Altium 3D PCB Render" width="48%"/>
+  <img src="Images/Main_PCB.jpg" alt="Assembled CNC-Milled Optical Receiver PCB" height="250"/>
+  &nbsp;
+  <img src="Images/TOP_3D.png" alt="Altium 3D PCB Render" height="250"/>
 </p>
 
 ## Key Features
@@ -55,8 +56,8 @@ An open-source analog laser microphone and optical audio receiver designed from 
 ## Authors
 
 * **Ebubekir Taşcı** — [@ebubekirtascieee](https://github.com/ebubekirtascieee)
-* **Salih Burak Aydoğdu**
-
+* **Salih Burak Aydoğdu** — [@salihburock](https://github.com/salihburock)
+  
 ## License
 
 This project is released under the **MIT License** — see the [LICENSE](LICENSE) file for details.
